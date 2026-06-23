@@ -1,0 +1,21 @@
+# ── Données personnelles (RGPD) — NE PAS publier ──
+# Les exports d'audit contiennent des données client réelles (nom, adresse...).
+audit-*.json
+*audit*.json
+
+# ── Backend applicatif (propriétaire, volumineux) ──
+# Décommenter pour l'inclure volontairement.
+app.py
+
+# ── Documents sources volumineux ──
+# Arrêté officiel (document public, ~5 Mo) et son extraction texte.
+*.pdf
+methode_3cl.txt
+
+# ── Sauvegardes & artefacts ──
+*.bak
+*.ORIGINAL.bak
+__pycache__/
+*.pyc
+.DS_Store
+/tmp/
